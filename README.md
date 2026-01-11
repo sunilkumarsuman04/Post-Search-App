@@ -1,50 +1,118 @@
-# Welcome to your Expo app 👋
+📱 React Native Post Search App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A mobile application built using React Native (Expo) that fetches posts from a public API, allows users to search posts instantly, and saves search history using AsyncStorage. The app also includes modern UI enhancements and bonus features.
 
-## Get started
+🚀 Features
+✅ Mandatory Features (As per Assessment)
 
-1. Install dependencies
+📡 Fetch posts from API
+https://jsonplaceholder.typicode.com/posts
 
-   ```bash
-   npm install
-   ```
+📋 Display posts using FlatList
 
-2. Start the app
+🔍 Real-time search filtering (case-insensitive)
 
-   ```bash
-   npx expo start
-   ```
+💾 Save search text using AsyncStorage
 
-In the output, you'll find options to open the app in a
+🔄 Restore search automatically on app restart
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+⚠️ Error handling for:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+No internet / API failure
 
-## Get a fresh project
+Empty search results
 
-When you're ready, run:
+🌟 Bonus Features
 
-```bash
-npm run reset-project
-```
+❤️ Favorite posts (saved in AsyncStorage)
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+🔄 Pull-to-refresh
 
-## Learn more
+🔍 Search bar with icon and clear button
 
-To learn more about developing your project with Expo, look at the following resources:
+⚡ Debounced search for smooth typing
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+🎨 Modern and responsive UI
 
-## Join the community
+📱 Works on both mobile and web (Expo)
 
-Join our community of developers creating universal apps.
+🛠️ Tech Stack
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+React Native
+
+Expo
+
+AsyncStorage
+
+JavaScript / TypeScript
+
+Expo Vector Icons
+
+📂 Project Structure
+postApp/
+ ├── app/(tabs)/index.tsx     # Main screen
+ ├── components/PostCard.js  # Reusable post card
+ ├── services/api.js         # API service
+ ├── assets/
+ ├── package.json
+ └── README.md
+
+▶️ How to Run the Project
+1️⃣ Install Dependencies
+npm install
+
+2️⃣ Start the App
+npx expo start
+
+
+For clearing cache (recommended):
+
+npx expo start -c
+
+3️⃣ Run on Device
+
+📱 Install Expo Go App on your mobile
+
+Scan the QR code from terminal
+
+OR press W to run on web browser
+
+🧪 Testing Checklist
+
+✔ Posts load successfully
+
+✔ Search filters instantly
+
+✔ Search persists after app restart
+
+✔ Favorites save correctly
+
+✔ Pull-to-refresh works
+
+✔ Error message appears when internet is off
+
+✔ Empty search shows “No posts found”
+
+📦 Libraries Used
+
+expo
+
+react-native
+
+@react-native-async-storage/async-storage
+
+@expo/vector-icons
+
+👨‍💻 Developer
+
+Name: Sunil Kumar
+Role: Full Stack Developer / Fresher
+Skills: React, React Native, Java, Spring Boot, SQL, Tailwind CSS
+
+📌 Notes
+
+This project follows clean architecture with reusable components.
+
+API logic is separated into service files.
+
+UI is optimized for mobile experience.
